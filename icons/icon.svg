@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 圆形背景 -->
+  <circle cx="64" cy="64" r="58" fill="url(#gradient)"/>
+
+  <!-- 三条白色横线 -->
+  <rect x="32" y="46" width="64" height="5" rx="2.5" fill="white"/>
+  <rect x="32" y="64" width="64" height="5" rx="2.5" fill="white"/>
+  <rect x="32" y="82" width="64" height="5" rx="2.5" fill="white"/>
+
+  <!-- 黄色定位点 -->
+  <circle cx="100" cy="46" r="4" fill="#FDD835"/>
+</svg>
